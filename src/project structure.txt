@@ -1,0 +1,17 @@
+HIGH_FIDELITY_PDF_PIPELINE/
+├── run_pipeline.py           # Main orchestrator
+├── step1_validate_links.py   # URL validation & PDF link extraction
+├── step2_download_pdfs.py    # PDF downloading
+├── step3_pdf_to_word.py      # High-fidelity PDF to Word
+├── step4_word_to_excel.py    # High-fidelity Word to Excel
+├── step5_process_excel.py    # Add metadata & cleanup
+├── utils/
+│   ├── __init__.py
+│   ├── file_utils.py         # File operations, naming
+│   ├── html_utils.py         # HTML parsing for PDF links
+│   ├── pdf_utils.py          # PDF validation & OCR detection
+│   └── logging_utils.py      # Logging setup
+├── requirements.txt
+├── run.bat                   # Windows runner
+├── run.sh                    # Linux/Mac runner
+└── sample_links.txt

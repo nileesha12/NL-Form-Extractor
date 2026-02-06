@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output directories
+outputs/
+runs/
+results/
+*.xlsx
+*.docx
+*.pdf
+
+# Logs
+*.log
+
+# Data files
+*.csv
+*.json
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Configurations
+config.yaml
+local_config.yaml
+secrets.yaml

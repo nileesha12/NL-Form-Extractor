@@ -1,0 +1,22 @@
+pipeline:
+  enable_nl_detection: true
+  enable_ocr: false
+  max_workers: 4
+  timeout_seconds: 60
+  retry_attempts: 3
+
+download:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  max_file_size_mb: 100
+
+nl_forms:
+  confidence_threshold: 0.6
+  analyze_pages: 15
+
+output:
+  base_directory: "runs"
+  preserve_intermediate_files: true
+
+logging:
+  level: "INFO"
+  log_to_file: true
